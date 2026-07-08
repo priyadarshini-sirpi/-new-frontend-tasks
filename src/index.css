@@ -1,0 +1,131 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  /* ===========================
+     Custom Colors
+  =========================== */
+
+  --color-primary: #2563eb;
+  --color-secondary: #0f172a;
+  --color-accent: #14b8a6;
+  --color-background: #f8fafc;
+
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+
+  /* NEW Custom Brand Colors */
+  --color-brand: #4f46e5;
+  --color-brand-light: #6366f1;
+  --color-brand-dark: #312e81;
+
+  /* ===========================
+     Fonts
+  =========================== */
+
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* ===========================
+     Custom Spacing
+  =========================== */
+
+  --spacing-18: 4.5rem;
+  --spacing-22: 5.5rem;
+  --spacing-30: 7.5rem;
+
+  /* ===========================
+     Border Radius
+  =========================== */
+
+  --radius-card: 1rem;
+  --radius-button: 0.75rem;
+
+  /* ===========================
+     Shadows
+  =========================== */
+
+  --shadow-card: 0 8px 20px rgba(0, 0, 0, 0.1);
+  --shadow-hover: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* ===========================
+   Global Styles & Reset
+=========================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-background, #f8fafc);
+  color: #1e293b;
+  font-family: var(--font-body, "Inter", sans-serif);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===========================
+   Typography
+=========================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading, "Poppins", sans-serif);
+  font-weight: 700;
+  margin: 0;
+}
+
+p {
+  font-family: var(--font-body, "Inter", sans-serif);
+  margin: 0;
+}
+
+/* ===========================
+   Links
+=========================== */
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+/* ===========================
+   Images & Media
+=========================== */
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
